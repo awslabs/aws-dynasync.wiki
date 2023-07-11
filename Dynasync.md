@@ -37,6 +37,7 @@
 - [generatePhysicalName](../wiki/Dynasync#generatephysicalname)
 - [getResourceArnAttribute](../wiki/Dynasync#getresourcearnattribute)
 - [getResourceNameAttribute](../wiki/Dynasync#getresourcenameattribute)
+- [getUserPoolAuthMode](../wiki/Dynasync#getuserpoolauthmode)
 - [mergeProps](../wiki/Dynasync#mergeprops)
 - [toString](../wiki/Dynasync#tostring)
 - [init](../wiki/Dynasync#init)
@@ -64,7 +65,7 @@ Resource.constructor
 
 #### Defined in
 
-[src/index.ts:23](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L23)
+[src/index.ts:23](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L23)
 
 ## Properties
 
@@ -74,7 +75,7 @@ Resource.constructor
 
 #### Defined in
 
-[src/index.ts:14](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L14)
+[src/index.ts:14](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L14)
 
 ___
 
@@ -84,7 +85,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:26](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L26)
+[src/index.ts:26](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L26)
 
 ___
 
@@ -94,7 +95,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:13](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L13)
+[src/index.ts:13](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L13)
 
 ___
 
@@ -118,7 +119,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:25](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L25)
+[src/index.ts:25](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L25)
 
 ___
 
@@ -167,7 +168,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:24](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L24)
+[src/index.ts:24](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L24)
 
 ___
 
@@ -191,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:12](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L12)
+[src/index.ts:12](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L12)
 
 ## Accessors
 
@@ -205,7 +206,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:63](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L63)
+[src/index.ts:70](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L70)
 
 ## Methods
 
@@ -248,7 +249,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:67](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L67)
+[src/index.ts:74](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L74)
 
 ___
 
@@ -368,6 +369,26 @@ node_modules/aws-cdk-lib/core/lib/resource.d.ts:160
 
 ___
 
+### getUserPoolAuthMode
+
+▸ `Private` **getUserPoolAuthMode**(`properties`): `AuthorizationMode`
+
+#### Parameters
+
+| Name | Type |
+| :------ | :------ |
+| `properties` | [`DynasyncProps`](../wiki/types.DynasyncProps) |
+
+#### Returns
+
+`AuthorizationMode`
+
+#### Defined in
+
+[src/index.ts:113](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L113)
+
+___
+
 ### mergeProps
 
 ▸ `Private` **mergeProps**(`config`, `props`): [`DynasyncProps`](../wiki/types.DynasyncProps)
@@ -385,7 +406,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:73](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L73)
+[src/index.ts:80](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L80)
 
 ___
 
@@ -427,7 +448,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:19](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/index.ts#L19)
+[src/index.ts:19](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L19)
 
 ___
 

@@ -31,7 +31,7 @@
 
 #### Defined in
 
-[src/types.ts:90](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L90)
+[src/types.ts:91](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L91)
 
 ___
 
@@ -41,7 +41,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:98](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L98)
+[src/types.ts:99](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L99)
 
 ___
 
@@ -51,7 +51,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:99](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L99)
+[src/types.ts:100](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L100)
 
 ___
 
@@ -61,7 +61,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:93](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L93)
+[src/types.ts:94](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L94)
 
 ___
 
@@ -71,7 +71,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:94](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L94)
+[src/types.ts:95](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L95)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:100](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L100)
+[src/types.ts:101](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L101)
 
 ___
 
@@ -91,7 +91,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:91](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L91)
+[src/types.ts:92](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L92)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:86](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L86)
+[src/types.ts:87](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L87)
 
 ___
 
@@ -111,7 +111,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:101](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L101)
+[src/types.ts:102](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L102)
 
 ___
 
@@ -121,7 +121,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:89](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L89)
+[src/types.ts:90](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L90)
 
 ___
 
@@ -131,7 +131,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:88](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L88)
+[src/types.ts:89](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L89)
 
 ___
 
@@ -141,7 +141,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:96](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L96)
+[src/types.ts:97](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L97)
 
 ___
 
@@ -151,7 +151,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:92](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L92)
+[src/types.ts:93](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L93)
 
 ___
 
@@ -161,7 +161,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:95](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L95)
+[src/types.ts:96](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L96)
 
 ___
 
@@ -171,7 +171,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:97](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L97)
+[src/types.ts:98](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L98)
 
 ___
 
@@ -181,4 +181,4 @@ ___
 
 #### Defined in
 
-[src/types.ts:87](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L87)
+[src/types.ts:88](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L88)

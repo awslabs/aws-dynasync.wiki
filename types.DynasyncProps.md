@@ -14,6 +14,7 @@
 
 - [account](../wiki/types.DynasyncProps#account)
 - [apiProps](../wiki/types.DynasyncProps#apiprops)
+- [auth](../wiki/types.DynasyncProps#auth)
 - [configFile](../wiki/types.DynasyncProps#configfile)
 - [deleteTablesWithStack](../wiki/types.DynasyncProps#deletetableswithstack)
 - [environmentFromArn](../wiki/types.DynasyncProps#environmentfromarn)
@@ -56,7 +57,17 @@ ___
 
 #### Defined in
 
-[src/types.ts:21](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L21)
+[src/types.ts:21](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L21)
+
+___
+
+### auth
+
+• `Optional` **auth**: `AuthorizationMode`[]
+
+#### Defined in
+
+[src/types.ts:23](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L23)
 
 ___
 
@@ -66,7 +77,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:17](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L17)
+[src/types.ts:17](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L17)
 
 ___
 
@@ -76,7 +87,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:23](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L23)
+[src/types.ts:24](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L24)
 
 ___
 
@@ -161,7 +172,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:22](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L22)
+[src/types.ts:22](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L22)
 
 ___
 
@@ -171,7 +182,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:16](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L16)
+[src/types.ts:16](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L16)
 
 ___
 
@@ -181,7 +192,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:18](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L18)
+[src/types.ts:18](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L18)
 
 ___
 
@@ -191,7 +202,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:15](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L15)
+[src/types.ts:15](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L15)
 
 ___
 
@@ -201,7 +212,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:20](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L20)
+[src/types.ts:20](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L20)
 
 ___
 
@@ -211,4 +222,4 @@ ___
 
 #### Defined in
 
-[src/types.ts:19](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L19)
+[src/types.ts:19](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L19)

@@ -35,7 +35,7 @@
 
 #### Defined in
 
-[src/types.ts:29](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L29)
+[src/types.ts:30](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L30)
 
 ___
 
@@ -49,7 +49,7 @@ SchemaTableBase.auto
 
 #### Defined in
 
-[src/types.ts:47](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L47)
+[src/types.ts:48](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L48)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:30](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L30)
+[src/types.ts:31](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L31)
 
 ___
 
@@ -69,7 +69,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:31](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L31)
+[src/types.ts:32](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L32)
 
 ___
 
@@ -83,7 +83,7 @@ SchemaTableBase.mutation
 
 #### Defined in
 
-[src/types.ts:50](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L50)
+[src/types.ts:51](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L51)
 
 ___
 
@@ -93,7 +93,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:27](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L27)
+[src/types.ts:28](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L28)
 
 ___
 
@@ -103,7 +103,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:32](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L32)
+[src/types.ts:33](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L33)
 
 ___
 
@@ -117,7 +117,7 @@ SchemaTableBase.props
 
 #### Defined in
 
-[src/types.ts:45](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L45)
+[src/types.ts:46](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L46)
 
 ___
 
@@ -131,7 +131,7 @@ SchemaTableBase.query
 
 #### Defined in
 
-[src/types.ts:49](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L49)
+[src/types.ts:50](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L50)
 
 ___
 
@@ -145,7 +145,7 @@ SchemaTableBase.scan
 
 #### Defined in
 
-[src/types.ts:46](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L46)
+[src/types.ts:47](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L47)
 
 ___
 
@@ -155,7 +155,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:28](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L28)
+[src/types.ts:29](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L29)
 
 ___
 
@@ -169,7 +169,7 @@ SchemaTableBase.subscription
 
 #### Defined in
 
-[src/types.ts:48](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L48)
+[src/types.ts:49](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L49)
 
 ___
 
@@ -183,7 +183,7 @@ SchemaTableBase.tableName
 
 #### Defined in
 
-[src/types.ts:44](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L44)
+[src/types.ts:45](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L45)
 
 ___
 
@@ -193,4 +193,4 @@ ___
 
 #### Defined in
 
-[src/types.ts:33](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L33)
+[src/types.ts:34](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L34)

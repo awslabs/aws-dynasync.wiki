@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[src/types.ts:54](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L54)
+[src/types.ts:55](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L55)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[src/types.ts:55](https://github.com/awslabs/aws-dynasync/blob/cf02de4/src/types.ts#L55)
+[src/types.ts:56](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L56)
