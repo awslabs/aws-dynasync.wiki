@@ -1,6 +1,8 @@
 ## AWS Dynasync
 
+![Version](https://img.shields.io/npm/v/aws-dynasync?style=plastic)
 ![Build](https://img.shields.io/github/actions/workflow/status/awslabs/aws-dynasync/release.yml?style=plastic)
+![License](https://img.shields.io/github/license/awslabs/aws-dynasync?style=plastic)
 
 `AWS Dynasync` allows you to create an AWS AppSync GraphQL Api and a set of Amazon DynamoDB tables with a single command. Automate the building and provisioning of a GraphQL API using a single config file with AWS AppSync and Amazon DynamoDb to store the data. The process defines the data tables and GraphQl types to be used. Then using the AWS CDK all of the tables are created, all of the queries and mutations are generated, and all of the data sources connected to have a fully functioning API.
 
@@ -11,6 +13,7 @@
     - [Config File](#config-file)
     - [Index.ts](#indexts)
     - [Schema.graphql](#schemagraphql)
+    - [DynamoDB Tables](#dynamodb-tables)
 - [Interfaces](#interfaces)
     - [DynasyncProps](#dynasyncprops)
     - [SchemaTable](#schematable)
@@ -385,6 +388,8 @@ app.synth()
         SAP
     }
 ```
+### DynamoDB Tables
+![DynamoDB Tables](/assets/images/db.png)
 
 ## Delete Tables With Stack
 Unlike most resources, AWS CDK `DynamoDB` tables are set to be retained by default when their `CloudFormation` stack is deleted. In most cases this is preferable to ensure that data is not lost by mistake, but it can also cause issues during the development process and in lower environments when stacks are often deleted and run again.
