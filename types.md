@@ -37,7 +37,7 @@
 
 #### Defined in
 
-[src/types.ts:105](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L105)
+[src/types.ts:105](https://github.com/awslabs/aws-dynasync/blob/8361421/src/types.ts#L105)
 
 ___
 
@@ -47,7 +47,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:114](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L114)
+[src/types.ts:114](https://github.com/awslabs/aws-dynasync/blob/8361421/src/types.ts#L114)
 
 ___
 
@@ -57,7 +57,7 @@ ___
 
 #### Defined in
 
-[src/types.ts:122](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L122)
+[src/types.ts:122](https://github.com/awslabs/aws-dynasync/blob/8361421/src/types.ts#L122)
 
 ___
 
@@ -67,4 +67,4 @@ ___
 
 #### Defined in
 
-[src/types.ts:111](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/types.ts#L111)
+[src/types.ts:111](https://github.com/awslabs/aws-dynasync/blob/8361421/src/types.ts#L111)

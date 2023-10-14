@@ -27,6 +27,7 @@
 
 ### Accessors
 
+- [api](../wiki/Dynasync#api)
 - [props](../wiki/Dynasync#props)
 
 ### Methods
@@ -65,7 +66,7 @@ Resource.constructor
 
 #### Defined in
 
-[src/index.ts:23](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L23)
+[src/index.ts:30](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L30)
 
 ## Properties
 
@@ -75,7 +76,7 @@ Resource.constructor
 
 #### Defined in
 
-[src/index.ts:14](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L14)
+[src/index.ts:14](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L14)
 
 ___
 
@@ -85,7 +86,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:26](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L26)
+[src/index.ts:33](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L33)
 
 ___
 
@@ -95,7 +96,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:13](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L13)
+[src/index.ts:13](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L13)
 
 ___
 
@@ -119,7 +120,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:25](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L25)
+[src/index.ts:32](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L32)
 
 ___
 
@@ -135,7 +136,7 @@ Resource.node
 
 #### Defined in
 
-node_modules/constructs/lib/construct.d.ts:256
+node_modules/constructs/lib/construct.d.ts:265
 
 ___
 
@@ -168,7 +169,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:24](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L24)
+[src/index.ts:31](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L31)
 
 ___
 
@@ -192,9 +193,25 @@ ___
 
 #### Defined in
 
-[src/index.ts:12](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L12)
+[src/index.ts:12](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L12)
 
 ## Accessors
+
+### api
+
+• `get` **api**(): `GraphqlApi`
+
+GraphqlApi created by Dynasync
+
+#### Returns
+
+`GraphqlApi`
+
+#### Defined in
+
+[src/index.ts:26](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L26)
+
+___
 
 ### props
 
@@ -206,7 +223,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:70](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L70)
+[src/index.ts:77](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L77)
 
 ## Methods
 
@@ -249,7 +266,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:74](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L74)
+[src/index.ts:81](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L81)
 
 ___
 
@@ -385,7 +402,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:113](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L113)
+[src/index.ts:120](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L120)
 
 ___
 
@@ -406,7 +423,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:80](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L80)
+[src/index.ts:87](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L87)
 
 ___
 
@@ -426,7 +443,7 @@ Resource.toString
 
 #### Defined in
 
-node_modules/constructs/lib/construct.d.ts:269
+node_modules/constructs/lib/construct.d.ts:278
 
 ___
 
@@ -448,7 +465,7 @@ ___
 
 #### Defined in
 
-[src/index.ts:19](https://github.com/awslabs/aws-dynasync/blob/c70f44d/src/index.ts#L19)
+[src/index.ts:19](https://github.com/awslabs/aws-dynasync/blob/8361421/src/index.ts#L19)
 
 ___
 
@@ -490,7 +507,7 @@ Resource.isConstruct
 
 #### Defined in
 
-node_modules/constructs/lib/construct.d.ts:252
+node_modules/constructs/lib/construct.d.ts:261
 
 ___
 
